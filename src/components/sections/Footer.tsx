@@ -1,5 +1,4 @@
 import { BrandMark } from "@/components/BrandMark";
-import { ImpressumDialog } from "@/components/ImpressumDialog";
 import { PrivacyDialog } from "@/components/PrivacyDialog";
 import { EmailLink, PhoneLink, WhatsappTextLink } from "@/components/cta";
 import { footerLinks, siteConfig } from "@/data/site";
@@ -42,7 +41,12 @@ export function Footer() {
                 <PrivacyDialog />
               </li>
               <li>
-                <ImpressumDialog />
+                <a
+                  href="/impressum"
+                  className="focus-ring rounded-md text-stone-500 transition-colors hover:text-primary"
+                >
+                  Impressum
+                </a>
               </li>
             </ul>
           </nav>
@@ -83,7 +87,12 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-5">
             <PrivacyDialog label="Datenschutz" />
-            <ImpressumDialog label="Impressum" />
+            <a
+              href="/impressum"
+              className="focus-ring rounded-md text-stone-500 transition-colors hover:text-primary"
+            >
+              Impressum
+            </a>
           </div>
         </div>
       </div>
